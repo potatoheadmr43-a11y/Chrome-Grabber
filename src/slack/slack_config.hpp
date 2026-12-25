@@ -13,9 +13,9 @@
 #endif
 
 #ifndef SLACK_DEFAULT_TOKEN
-#define SLACK_DEFAULT_TOKEN "xoxb-12543964046641-12540112727766-bQFexePWkxht60pTsGsgdOaO"
+#define SLACK_DEFAULT_TOKEN "token here"
 #endif
 
 #ifndef SLACK_DEFAULT_CHANNEL
-#define SLACK_DEFAULT_CHANNEL "C0CKTPL6DCL"
+#define SLACK_DEFAULT_CHANNEL "channel id here"
 #endif
