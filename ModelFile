@@ -1,0 +1,7 @@
+FROM dolphin-mixtral:8x7b
+PARAMETER num_ctx 32768
+PARAMETER repeat_penalty 1.15
+PARAMETER repeat_last_n 128
+PARAMETER temperature 0.6
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"

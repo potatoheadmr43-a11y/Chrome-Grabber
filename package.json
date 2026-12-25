@@ -1,0 +1,14 @@
+{
+  "name": "slack-discord-bot",
+  "version": "1.0.0",
+  "description": "Uploads extracted browser data to a Slack channel using a bot token",
+  "main": "src/slack-bot.js",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "express": "^4.17.3"
+  },
+  "scripts": {
+    "start": "node src/slack-bot.js",
+    "serve": "node src/slack-bot.js --serve"
+  }
+}
